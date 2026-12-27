@@ -1,20 +1,18 @@
-# [Telegram X](https://play.google.com/store/apps/details?id=org.thunderdog.challegram) — a slick experimental Telegram client based on [TDLib](https://core.telegram.org/tdlib).
+# SafeGram-X
 
-![Telegram X](/images/feature.png)
+A child-safe fork of [Telegram X](https://github.com/TGX-Android/Telegram-X) built on [TDLib](https://core.telegram.org/tdlib), designed to keep kids safe from unwanted content and interactions.
 
-This is the complete source code and the build instructions for the official alternative Android client for the Telegram messenger, based on the [Telegram API](https://core.telegram.org/api) and the [MTProto](https://core.telegram.org/mtproto) secure protocol via [TDLib](https://github.com/TGX-Android/tdlib).
+## Child-Safety Features
 
-* [**Telegram X** on Google Play](http://play.google.com/store/apps/details?id=org.thunderdog.challegram) ([subscribe to beta](https://play.google.com/apps/testing/org.thunderdog.challegram))
-* [APKs and Build Info](https://t.me/tgx_log)
-* [Bot to verify APK hash](https://t.me/tgx_bot)
+* **Global search disabled** — No public chat/channel/bot search and no toggle in Settings to re-enable it.
+* **18+ / sensitive content permanently blocked** — `ignore_sensitive_content_restrictions` is locked to `false` and `needRestrictContent()` is locked to `true`, with both **Display sensitive content** and **Ignore restrictions** toggles removed from Settings.
+* **In-app browser & Instant View disabled** — Links open externally instead of inside an in-app browser, and Instant View is disabled.
+* **GIF search & autoplay disabled** — GIF autoplay is permanently off, its Settings toggle is removed, and GIF inline bot search is disabled.
+* **Public sticker & emoji search disabled** — Only installed sticker/emoji sets are returned during search.
 
-<details>
-<summary>Other sources</summary>
+## Credits
 
-* [**Telegram X** on Huawei AppGallery](https://appgallery.huawei.com/app/C101754199)
-* [**GitHub Releases**](https://github.com/TGX-Android/Telegram-X/releases)
-
-</details>
+SafeGram-X is based on the open-source [Telegram X](https://github.com/TGX-Android/Telegram-X) Android client and [TDLib](https://github.com/TGX-Android/tdlib).
 
 ## Build instructions
 
